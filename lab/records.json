@@ -1,1 +1,58 @@
-[]
+[
+  {
+    "schema": "da-lab/1",
+    "kind": "capability",
+    "id": "reopen-a-renamed-sample",
+    "title": "Reopen a renamed deck from a collection",
+    "summary": "After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook.",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "actor": "A project organiser",
+    "input": "Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook.",
+    "output": "After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook.",
+    "check": "Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook. In DaSlides, select the title at the top left, type “East Gate · Sunday” and press Enter. Use your browser’s Back button to return to DaDesk. Refresh DaDesk and select East Gate · Sunday. You should see the garden talk again, with the new title. Garden notes and Plant inventory keep their own names.",
+    "limits": "Use the local web server in the README to share titles across pages. File URLs can isolate browser storage. This sample collection does not scan your Mac or connect to cloud drives.",
+    "links": [
+      "dadesk"
+    ]
+  },
+  {
+    "schema": "da-lab/1",
+    "kind": "capability",
+    "id": "route-a-sample",
+    "title": "Open a sample in its matching editor",
+    "summary": "The presentation, document and workbook open in DaSlides, DaDocs and DaSheets respectively.",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "actor": "A project organiser",
+    "input": "Use the assembled DaDesk build with all three editors.",
+    "output": "The presentation, document and workbook open in DaSlides, DaDocs and DaSheets respectively.",
+    "check": "Open each row from a fresh collection. Compare the editor title with the sample name, then return before trying the next row.",
+    "limits": "Editors missing at build time remain unavailable. No other files are indexed.",
+    "links": [
+      "dadesk"
+    ]
+  },
+  {
+    "schema": "da-lab/1",
+    "kind": "artifact",
+    "id": "dadesk",
+    "title": "DaDesk developer edition",
+    "summary": "DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address.",
+    "credit": "Aly Dawlad · Da Applied AI Lab",
+    "revision": 1,
+    "version": "0.1.0-dev.1",
+    "source": "https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0-dev.1",
+    "repository": "https://github.com/DaAppliedAI/dadesk",
+    "commit": "8a61a580c4c932d6d7cb707e91e34427f32fc072",
+    "path": "apps/dadesk/main.tsx",
+    "licence": "MIT. Third-party font, icon and dependency notices travel with the build.",
+    "capabilities": [
+      "reopen-a-renamed-sample",
+      "route-a-sample"
+    ],
+    "use": "Build the tagged source using Node 24 and the instructions in README.md. Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook. In DaSlides, select the title at the top left, type “East Gate · Sunday” and press Enter. Use your browser’s Back button to return to DaDesk.",
+    "limits": "Build DaDesk without sibling editors. The rows explain which build is missing and contain no launch links. Build the editors in sibling folders, then rebuild DaDesk. This source edition targets desktop browsers. Da Environment installation and native macOS distribution are untested.",
+    "evidence": "After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure."
+  }
+]
