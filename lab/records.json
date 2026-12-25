@@ -40,11 +40,11 @@
     "title": "DaDesk developer edition",
     "summary": "DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address.",
     "credit": "Aly Dawlad · Da Applied AI Lab",
-    "revision": 1,
-    "version": "0.1.0-dev.1",
-    "source": "https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0-dev.1",
+    "revision": 2,
+    "version": "0.1.0",
+    "source": "https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0",
     "repository": "https://github.com/DaAppliedAI/dadesk",
-    "commit": "8a61a580c4c932d6d7cb707e91e34427f32fc072",
+    "commit": "5066706db55a58cf9f4e389677c1bd8b51610e91",
     "path": "apps/dadesk/main.tsx",
     "licence": "MIT. Third-party font, icon and dependency notices travel with the build.",
     "capabilities": [
@@ -53,6 +53,9 @@
     ],
     "use": "Build the tagged source using Node 24 and the instructions in README.md. Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook. In DaSlides, select the title at the top left, type “East Gate · Sunday” and press Enter. Use your browser’s Back button to return to DaDesk.",
     "limits": "Build DaDesk without sibling editors. The rows explain which build is missing and contain no launch links. Build the editors in sibling folders, then rebuild DaDesk. This source edition targets desktop browsers. Da Environment installation and native macOS distribution are untested.",
-    "evidence": "After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure."
+    "evidence": "After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook. Tested on a synthetic fixture in Chromium on macOS. See docs/capability.md at this version for the procedure and expected failure.",
+    "prior": "https://github.com/DaAppliedAI/dadesk/blob/73742987dbc3339f9d4b4b613c8fa2b21f8dd173/lab/records.json",
+    "change": "First regular developer source release with new preview artwork and citation metadata. The browser example is unchanged.",
+    "published": "2026-12-25"
   }
 ]
