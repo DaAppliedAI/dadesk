@@ -6,19 +6,23 @@
 
 `reopen-a-renamed-sample` · A project organiser
 
-Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook.
+**Starting point.** Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook.
 
-Open DaDesk and choose the first row, Garden talk. It opens in DaSlides. The other two rows lead to a document and a workbook. In DaSlides, select the title at the top left, type “East Gate · Sunday” and press Enter. Use your browser’s Back button to return to DaDesk. Refresh DaDesk and select East Gate · Sunday. You should see the garden talk again, with the new title. Garden notes and Plant inventory keep their own names.
+**Check.** In DaSlides, select the title at the top left, type “East Gate · Sunday” and press Enter. Use your browser’s Back button to return to DaDesk. Refresh DaDesk and select East Gate · Sunday. You should see the garden talk again, with the new title. Garden notes and Plant inventory keep their own names.
 
-Use the included local web server to share titles across pages. File URLs can isolate browser storage. This sample collection does not scan your Mac or connect to cloud drives.
+**Expected result.** After a title change and reload, the first row read “East Gate · Sunday”. It reopened the same deck. The other rows opened the document and workbook.
+
+Use the local web server in the README to share titles across pages. File URLs can isolate browser storage. This sample collection does not scan your Mac or connect to cloud drives.
 
 ## Open a sample in its matching editor
 
 `route-a-sample` · A project organiser
 
-Use the assembled DaDesk build with all three editors.
+**Starting point.** Use the assembled DaDesk build with all three editors.
 
-Open each row from a fresh collection. Compare the editor title with the sample name, then return before trying the next row.
+**Check.** Open each row from a fresh collection. Compare the editor title with the sample name, then return before trying the next row.
+
+**Expected result.** The presentation, document and workbook open in DaSlides, DaDocs and DaSheets respectively.
 
 Editors missing at build time remain unavailable. No other files are indexed.
 
