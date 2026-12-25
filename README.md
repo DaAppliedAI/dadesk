@@ -1,4 +1,6 @@
-![DaDesk — DaDesk lists a renamed presentation, a document and a workbook, each with its own editor icon.](lab/media/banner.png)
+![DaDesk · Research preview. The Desk library groups recent documents, slides, spreadsheets and design files.](lab/media/banner.png)
+
+*The developer build opens three sample files through their matching editors. The full library and connected sources are design references.*
 
 # DaDesk
 
