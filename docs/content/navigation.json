@@ -1,0 +1,32 @@
+[
+  {
+    "collection": "dadesk",
+    "id": "start",
+    "lang": "en",
+    "label": "DaDesk",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDesk",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "dadesk",
+    "id": "storage",
+    "lang": "en",
+    "label": "DaDesk",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDesk",
+    "group": "First steps",
+    "layout": "guide"
+  },
+  {
+    "collection": "dadesk",
+    "id": "build",
+    "lang": "en",
+    "label": "DaDesk",
+    "owner": "Da Applied AI Lab",
+    "tab": "DaDesk",
+    "group": "Contribute",
+    "layout": "guide"
+  }
+]

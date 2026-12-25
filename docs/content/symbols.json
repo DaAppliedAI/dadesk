@@ -1,0 +1,17 @@
+[
+  {
+    "page": "dadesk.start.en",
+    "icon": "book-bookmark",
+    "label": "Reopen a file"
+  },
+  {
+    "page": "dadesk.storage.en",
+    "icon": "archive-check",
+    "label": "Saved changes"
+  },
+  {
+    "page": "dadesk.build.en",
+    "icon": "checklist",
+    "label": "Build and test"
+  }
+]

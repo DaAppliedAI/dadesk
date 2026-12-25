@@ -1,0 +1,26 @@
+{
+  "name": "DaDesk",
+  "editors": [
+    {
+      "id": "daslides",
+      "name": "DaSlides",
+      "sample": "Garden talk",
+      "kind": "Presentation",
+      "documentId": "garden-slides"
+    },
+    {
+      "id": "dadocs",
+      "name": "DaDocs",
+      "sample": "Garden notes",
+      "kind": "Document",
+      "documentId": "garden-doc"
+    },
+    {
+      "id": "dasheets",
+      "name": "DaSheets",
+      "sample": "Plant inventory",
+      "kind": "Workbook",
+      "documentId": "garden-sheet"
+    }
+  ]
+}
