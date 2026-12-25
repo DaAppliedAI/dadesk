@@ -6,7 +6,7 @@
 
 DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address.
 
-[Source version 0.1.0](https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Source version 0.1.0](https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0) · [Version DOI · 10.5281/zenodo.25620105](https://doi.org/10.5281/zenodo.25620105) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
 [Application checks](https://github.com/DaAppliedAI/dadesk/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/dadesk/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/dadesk/releases/download/v0.1.0/SHA256SUMS) · [Posters](lab/media/)
 
