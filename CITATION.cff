@@ -7,7 +7,9 @@ authors:
     family-names: "Dawlad"
     affiliation: "Da Applied AI Lab"
     website: "https://github.com/alydawlad"
-version: "0.1.0-dev.1"
+version: "0.1.0"
 repository-code: "https://github.com/DaAppliedAI/dadesk"
 license: MIT
-url: "https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0-dev.1"
+url: "https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0"
+date-released: 2026-12-25
+abstract: "DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address."

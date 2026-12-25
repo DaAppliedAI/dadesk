@@ -1,14 +1,14 @@
-![DaDesk · Research preview. The Desk library groups recent documents, slides, spreadsheets and design files.](lab/media/banner.png)
+![DaDesk · Research preview. An agent points to three budget changes in a folder of Spring Market files.](lab/media/banner.png)
 
-*The developer build opens three sample files through their matching editors. The full library and connected sources are design references.*
+*Open three sample files in their matching editors. The agent review in the poster illustrates the design.*
 
 # DaDesk
 
 DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address.
 
-[Source version 0.1.0-dev.1](https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0-dev.1) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
+[Source version 0.1.0](https://github.com/DaAppliedAI/dadesk/releases/tag/v0.1.0) · [Capabilities](docs/capability.md) · [Lab records](lab/records.json) · [Contribute](CONTRIBUTING.md) · [MIT](LICENSE)
 
-[Application checks](https://github.com/DaAppliedAI/dadesk/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/dadesk/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/dadesk/releases/download/v0.1.0-dev.1/SHA256SUMS) · [Posters](lab/media/)
+[Application checks](https://github.com/DaAppliedAI/dadesk/actions/workflows/app-check.yml) · [Lab preflight](https://github.com/DaAppliedAI/dadesk/actions/workflows/lab-check.yml) · [Checksums](https://github.com/DaAppliedAI/dadesk/releases/download/v0.1.0/SHA256SUMS) · [Posters](lab/media/)
 
 ## Build locally
 
@@ -18,7 +18,7 @@ DaDesk can build without any editor. To open all three sample files, clone the f
 
 ~~~sh
 for project in daslides dadocs dasheets dadesk; do
-  git clone --branch v0.1.0-dev.1 https://github.com/DaAppliedAI/$project.git "$project"
+  git clone --branch v0.1.0 https://github.com/DaAppliedAI/$project.git "$project"
   (cd "$project" && npm ci --ignore-scripts && npm run check) || exit 1
 done
 python3 -m http.server 8080 --bind 127.0.0.1 --directory dadesk/dist

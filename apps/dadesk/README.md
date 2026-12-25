@@ -1,4 +1,4 @@
-# DaDesk 0.1.0-dev.1
+# DaDesk 0.1.0
 
 DaDesk is a launcher for three independently built editors. It matches sample files to editors by ID and reads their saved titles when they share one local web address.
 

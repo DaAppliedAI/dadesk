@@ -1,6 +1,6 @@
 # DaDesk capability checks
 
-**Objective.** Find the same deck after a title change. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0-dev.1. It makes no claim about user outcomes.
+**Objective.** Find the same deck after a title change. Check the result with a synthetic fixture and repeat it after reloading. This is an implementation check for 0.1.0. It makes no claim about user outcomes.
 
 ## Reopen a renamed deck from a collection
 
